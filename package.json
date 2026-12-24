@@ -1,0 +1,1 @@
+{"description":"make.fun entry: the funniest one-line excuse your washing machine gave for eating one sock","license":"MIT","main":"main.ts","name":"bounty-washing-machine","scripts":{"generate":"node generator.js","start":"node main.ts"},"type":"module","version":"1.0.0"}
